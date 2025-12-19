@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Monitor</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f4f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #18181b;
+        }
+        .card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            border: 1px solid #e4e4e7;
+        }
+        h1 {
+            color: #2563eb; /* Changed to Royal Blue */
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+        .status-box {
+            background-color: #eff6ff; /* Light Blue background */
+            border: 1px solid #bfdbfe;
+            color: #1e40af;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #71717a;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>System Monitor Active</h1>
+        <p>Real-time diagnostics are currently running.</p>
+        
+        <div id="app-status" class="status-box">
+            Loading Diagnostics...
+        </div>
+
+        <div class="footer">
+            Powered by Cloudflare Pages
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
